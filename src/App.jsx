@@ -43,10 +43,10 @@ function App({ pokemonData }) {
     <div id="app">
       <header id="header">
         <h1>Pokemon Memory Game</h1>
-        <h2>
+        <div className="instruction">
           Get points by clicking on an image but don't click on any more than
           once!
-        </h2>
+        </div>
       </header>
       <section id="scoreBoard">
         <span className="score">Score: {score}</span>
