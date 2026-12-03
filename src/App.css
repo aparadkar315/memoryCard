@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+#header {
+  height: 10%;
+}
+
+#scoreBoard {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 20px;
+  font-weight: 900;
+  padding: 20px 75px 10px 0;
+  height: 5%;
+  font-size: 25px;
+}
+
+.score {
+  background-color: beige;
+  padding: 5px;
+}
+
+#main {
+  display: flex;
+  justify-content: center;
+  height: 85%;
+}
+
+.cardsContainer {
+  margin: 0 75px;
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, 1fr);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: 900;
+  height: 200px;
+  width: 200px;
+  background-color: beige;
+}
