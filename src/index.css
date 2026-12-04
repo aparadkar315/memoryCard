@@ -5,14 +5,20 @@
 
 #root {
   display: flex;
-  width: 1200px;
-  height: 1100px;
-  justify-self: center;
-  background-color: aquamarine;
+  width: 100vw;
+  background-color: rgba(165, 42, 42, 0.39);
 }
 
 #app {
   display: flex;
   flex-direction: column;
-  height: 100%;
+  margin: 0 auto;
+  width: 1200px;
+  background-color: rgba(165, 42, 42, 0.39);
+}
+
+@media (max-width: 1100px) {
+  #app {
+    width: 100vw;
+  }
 }
